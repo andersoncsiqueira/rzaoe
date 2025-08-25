@@ -1,0 +1,93 @@
+.navbar {
+  background: linear-gradient(135deg, #000000f6 0%, #0a0a0a 100%);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  padding: 0 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #FFD700;
+  font-size: 24px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #FFA500;
+  transform: scale(1.05);
+}
+
+.brand-icon {
+  margin-right: 12px;
+  filter: drop-shadow(0 2px 4px rgba(255, 215, 0, 0.5));
+}
+
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  gap: 8px;
+}
+
+.navbar-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  color: #DAA520;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.navbar-link:hover {
+  background: rgba(218, 165, 32, 0.1);
+  color: #FFD700;
+  transform: translateY(-2px);
+}
+
+.navbar-link.active {
+  background: linear-gradient(45deg, #DAA520, #FFD700);
+  color: #2c1810;
+  box-shadow: 0 4px 15px rgba(218, 165, 32, 0.3);
+}
+
+.navbar-link.active:hover {
+  background: linear-gradient(45deg, #FFD700, #FFA500);
+}
+
+@media (max-width: 768px) {
+  .navbar-menu {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  
+  .navbar-link {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+  
+  .navbar-link span {
+    display: none;
+  }
+}
